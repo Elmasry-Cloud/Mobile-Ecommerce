@@ -1,0 +1,10 @@
+.dec,
+.inc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  background-color: var(--border_color);
+}

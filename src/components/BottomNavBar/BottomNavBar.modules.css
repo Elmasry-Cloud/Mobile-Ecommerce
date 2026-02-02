@@ -1,0 +1,18 @@
+.BottomNavBar {
+}
+/* .content ul li::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0;
+  left: 0;
+  bottom: -5px;
+  background-color: var(--white_color);
+}
+.content ul li:hover::after {
+  width: 100%;
+  transition: 0.5s;
+} */
+/* body:has(a.active) .content ul li.isactive::after {
+  width: 100%;
+} */
